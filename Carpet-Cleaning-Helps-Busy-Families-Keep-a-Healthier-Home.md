@@ -1,5 +1,6 @@
 ## Why Families Need Professional Carpet Cleaning in Mississauga
-Busy families spend most of their time on the go. School, work, sports, and playdates keep everyone moving. Sometimes, keeping the home clean is hard—especially when it comes to carpets. Carpet cleaning service is a smart solution for making your home healthy and fresh. Professional carpet cleaning in Mississauga helps families stay ahead of germs, dust, and stains, keeping the whole house safer for kids and adults alike.​
+Busy families spend most of their time on the go. School, work, sports, and playdates keep everyone moving. Sometimes, keeping the home clean is hard—especially when it comes to carpets. Carpet cleaning service is a smart solution for making your home healthy and fresh. Professional carpet cleaning in Mississauga helps families stay ahead of germs, dust, and stains, keeping the whole house safer for kids and adults alike.
+![How-Regular-Carpet-Cleaning-Improves-Health-and-Extends-Carpet-Life](https://github.com/user-attachments/assets/fada6bfa-805d-4374-952a-45d7071b2b53)
 ## What Is a Professional Carpet Cleaning Service?
 A professional carpet cleaning service is when trained cleaners use special equipment and safe products to deep clean your carpets. Unlike regular vacuuming, professional carpet cleaning in Mississauga reaches deep down to remove hidden dirt, dust mites, and allergens. The cleaning process uses hot water extraction, steam, or eco-friendly detergents, making carpets look new and feel soft again.
 ### Some services offer:
